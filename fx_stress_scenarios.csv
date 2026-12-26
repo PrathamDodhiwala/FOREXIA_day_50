@@ -1,0 +1,17 @@
+scenario_id,name,all_foreign_spot_shock,usd_incremental_shock,inr_rate_shift,foreign_rate_shift,vol_shift,basis_shift,source
+R00,base,0,0,0,0,0,0,hypothetical
+R01,INR appreciation,-0.1,0,0,0,0,0,hypothetical
+R02,INR depreciation,0.1,0,0,0,0,0,hypothetical
+R03,USD up,0,0.1,0,0,0,0,hypothetical
+R04,USD down,0,-0.1,0,0,0,0,hypothetical
+R05,INR rate up,0,0,0.01,0,0,0,hypothetical
+R06,foreign rates up,0,0,0,0.01,0,0,hypothetical
+R07,inflation proxy,0.04,0,0.005,0,0,0,hypothetical
+R08,vol spike,0,0,0,0,0.05,0,hypothetical
+R09,EM currency stress,0.15,0,0.01,0,0.04,0,hypothetical
+R10,correlation breakdown proxy,-0.04,0.12,0,0,0.06,0,hypothetical
+R11,basis widening,0,0,0,0,0,0.005,hypothetical
+R12,liquidity shock,0.06,0.04,0.01,0.005,0.03,0,hypothetical
+R13,combined adverse,0.15,0.08,0.015,0.01,0.05,0,hypothetical
+R14,combined relief,-0.08,-0.04,-0.005,-0.005,-0.02,0,hypothetical
+R15,INR rate down,0,0,-0.01,0,0,0,hypothetical

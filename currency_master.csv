@@ -1,0 +1,10 @@
+currency,reporting_currency,inr_per_unit,rate_1y,annual_inflation_assumption,source
+INR,INR,1,0.0593936986889,0.045,synthetic
+USD,INR,83.8207771313,0.042,0.025,synthetic
+EUR,INR,69.0952903147,0.027,0.022,synthetic
+GBP,INR,106.891296353,0.039,0.027,synthetic
+JPY,INR,0.568168727149,0.008,0.015,synthetic
+CHF,INR,74.4136743002,0.012,0.012,synthetic
+AUD,INR,52.0340213908,0.037,0.025,synthetic
+CAD,INR,59.0957155435,0.032,0.024,synthetic
+SGD,INR,60.8763578107,0.028,0.021,synthetic

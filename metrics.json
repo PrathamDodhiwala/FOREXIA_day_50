@@ -1,0 +1,18 @@
+{
+  "history_rows": 14366,
+  "business_days": 1306,
+  "exposures": 144,
+  "options": 264,
+  "forwards": 44,
+  "swaps": 24,
+  "ccs": 48,
+  "tests": 1225,
+  "scenarios": 16,
+  "gross_inr": 21871000.0,
+  "net_inr": 149000.0,
+  "historical_var95": 5654.85975860088,
+  "historical_es95": 7438.088745898995,
+  "adverse_pnl": 30629.99999999994,
+  "adverse_hedged": 428974.00000000006,
+  "usd_spot": 83.82077713133044
+}
